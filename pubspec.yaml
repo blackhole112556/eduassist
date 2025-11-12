@@ -1,0 +1,64 @@
+name: almunazzem
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+2 # (مهم: إحنا لسه على الإصدار 2 عشان التحديثات)
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_localizations:
+    sdk: flutter
+
+  # --- حزم فايربيز ---
+  firebase_core:
+  firebase_auth:
+  cloud_firestore:
+  firebase_storage:
+
+  # --- حزم الـ Provider والأدوات ---
+  provider:
+  shared_preferences:
+  intl: ^0.20.2
+  url_launcher:
+  restart_app:
+  flutter_slidable:
+  google_sign_in:
+
+  # (الباكيدجات بتاعة "التحديث")
+  package_info_plus:
+  dio:
+  open_filex:
+
+  cached_network_image:
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+  # --- (جديد) 1. الأداة السحرية بتاعة الأيقونات ---
+  flutter_launcher_icons: ^0.13.1
+  # --- (نهاية الجديد) ---
+
+flutter:
+  generate: true
+  uses-material-design: true
+
+  assets:
+    - assets/images/ # (ده الفولدر اللي فيه الأيقونة)
+
+# --- (جديد) 2. إعدادات الأداة السحرية ---
+# (ضيف البلوك ده في "آخر" الملف خالص)
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_logo.png" # (ده المسار اللي إنت حاطط فيه الأيقونة)
+  min_sdk_android: 21 # (عشان يتوافق مع الأندرويد)
+# --- (نهاية الجديد) ---

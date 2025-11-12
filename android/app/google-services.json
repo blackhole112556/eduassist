@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "767353602699",
+    "project_id": "almunazzem-app",
+    "storage_bucket": "almunazzem-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:767353602699:android:af77c260727b4836a68a8e",
+        "android_client_info": {
+          "package_name": "com.mohamed_hossam.almunazzem.almunazzem"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "767353602699-89npurvvls2s34lgv0tjll72cvf239t6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mohamed_hossam.almunazzem.almunazzem",
+            "certificate_hash": "0e1100358ab07276fd2721217f6a18d796238f69"
+          }
+        },
+        {
+          "client_id": "767353602699-p9l8s1kvohhgg3gkr70f3vi0rsn0h3cs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3PHfuRBQzXmZebnONZTnfGyiq-8q2ZrQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "767353602699-p9l8s1kvohhgg3gkr70f3vi0rsn0h3cs.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "767353602699-0hn771vv67i86thbvmfbbr7heptujfed.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.almunazzem"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

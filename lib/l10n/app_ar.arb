@@ -1,0 +1,340 @@
+{
+  "@@locale": "ar",
+
+  "appName": "EduAssist",
+
+  "loginTitle": "تسجيل الدخول",
+  "emailHint": "البريد الإلكتروني",
+  "passwordHint": "كلمة المرور",
+  "loginButton": "دخول",
+  "createAccountLink": "ليس لديك حساب؟ إنشاء حساب جديد",
+
+  "signupTitle": "إنشاء حساب جديد",
+  "nameHint": "الاسم بالكامل",
+  "confirmPasswordHint": "تأكيد كلمة المرور",
+  "signupButton": "إنشاء حساب",
+  "haveAccountLink": "لديك حساب بالفعل؟ تسجيل الدخول",
+
+  "settingsTitle": "الإعدادات",
+  "language": "اللغة",
+  "theme": "المظهر",
+  "themeLight": "فاتح (نهاري)",
+  "themeDark": "داكن (ليلي)",
+  "themeSystem": "افتراضي (حسب النظام)",
+  "themeConfirmTitle": "تأكيد تغيير المظهر",
+  "themeConfirmContent": "تطبيق هذا التغيير يتطلب إعادة تشغيل التطبيق. هل أنت موافق؟",
+  "themeConfirmLater": "لاحقاً",
+  "themeConfirmNow": "إعادة تشغيل الآن",
+  "themeSaved": "تم الحفظ. سيتم التطبيق عند إعادة تشغيل التطبيق.",
+  "colorTitle": "اللون الأساسي",
+  "colorChoose": "اختر لون التطبيق",
+  "securityTitle": "الأمان",
+  "securityChangeEmail": "تغيير البريد الإلكتروني",
+  "securityChangePassword": "تغيير كلمة المرور",
+  "privacyTitle": "الخصوصية",
+  "privacyDurationTitle": "مدة عرض الأرقام",
+  "privacyDurationSubtitle": "إخفاء تلقائي بعد {seconds} ثواني",
+  "@privacyDurationSubtitle": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "duration3Seconds": "3 ثواني (سريع)",
+  "duration5Seconds": "5 ثواني (متوسط)",
+  "duration10Seconds": "10 ثواني (بطئ)",
+
+  "tabHome": "الرئيسية",
+  "tabGroups": "المجموعات",
+  "tabAllStudents": "كل الطلاب",
+  "tabFinancials": "الماليات",
+  "homeUpcomingClass": "الحصة التالية",
+  "homeNoUpcomingClass": "لا توجد حصص قادمة",
+  "homeClassNow": "جارٍ الآن...",
+  "homeOverview": "نظرة عامة",
+  "homeQuickActions": "إجراءات سريعة",
+  "homeGroupsTotal": "إجمالي المجموعات",
+  "homeStudentsTotal": "إجمالي الطلاب",
+  "homeActionAttendance": "تسجيل الحضور",
+  "homeActionGrades": "إضافة درجات",
+  "homeActionSchedule": "جدول الحصص",
+  "homeActionPayment": "إضافة دفعة",
+  "groupsSearchHint": "بحث بالاسم...",
+  "groupsNoGroups": "لا توجد مجموعات. أضف واحدة الآن!",
+  "groupsAddTitle": "إضافة مجموعة جديدة",
+  "groupsEditTitle": "تعديل المجموعة",
+  "groupsNameLabel": "اسم المجموعة",
+  "groupsNameValidator": "الرجاء إدخال اسم للمجموعة",
+  "groupsStudentCount": "عدد الطلاب: {count}",
+  "@groupsStudentCount": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "studentsNoResults": "لا توجد نتائج مطابقة",
+
+  "drawerMyProfile": "ملفي الشخصي",
+  "drawerSettings": "الإعدادات",
+  "drawerAllStudents": "كل الطلاب",
+  "drawerContactUs": "تواصل معنا",
+  "drawerRateApp": "تقييم التطبيق",
+  "drawerLogout": "تسجيل الخروج",
+
+  "studentProfileTitle": "ملف الطالب",
+  "studentProfileEdit": "تعديل بيانات الطالب",
+  "profileTabInfo": "البيانات",
+  "profileTabGrades": "الدرجات",
+  "profileTabPayments": "الماليات",
+  "profileTabAttendance": "الغياب",
+  "infoLevel": "المستوى",
+  "infoGroup": "المجموعة",
+  "infoStudentPhone": "هاتف الطالب",
+  "infoParentPhone": "هاتف ولي الأمر",
+  "infoNoValue": "لا يوجد",
+  "contactCall": "اتصال",
+  "contactWhatsApp": "واتساب",
+
+  "gradesNoGrades": "لا توجد درجات مسجلة.",
+  "paymentsNoPayments": "لا توجد دفعات مسجلة.",
+  "attendanceNoRecords": "لا توجد سجلات حضور لهذه المجموعة.",
+  "attendanceAllPresent": "الطالب حاضر في جميع الحصص المسجلة.",
+  "attendanceStatusAbsent": "غايب",
+  "attendanceStatusLate": "متأخر",
+  "attendanceStatusExcused": "إذن",
+  "attendanceStatusOther": "غير مسجل",
+
+  "deleteConfirmTitle": "تأكيد الحذف",
+  "deleteConfirmContent": "هل أنت متأكد من حذف {item}؟",
+  "@deleteConfirmContent": {
+    "placeholders": {
+      "item": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteButtonDelete": "حذف",
+  "cancelButton": "إلغاء",
+  "editButton": "تعديل",
+  "test": "اختبار",
+  "paymentAmount": "{amount} جنيه",
+  "@paymentAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+
+  "errorCannotCall": "لا يمكن إجراء الاتصال",
+  "errorCannotOpenWhatsApp": "لا يمكن فتح واتساب. تأكد إنه مثبت على جهازك.",
+  "errorWrongPassword": "كلمة المرور الحالية خاطئة.",
+  "errorEmailInUse": "هذا البريد مستخدم بالفعل.",
+  "errorInvalidEmail": "صيغة البريد الإلكتروني غير صالحة.",
+  "errorWeakPassword": "كلمة المرور الجديدة ضعيفة جداً.",
+  "errorPasswordMismatch": "كلمتا المرور الجديدتان غير متطابقتين.",
+  "errorGeneric": "حدث خطأ غير متوقع.",
+  "errorUserNotFound": "المستخدم غير مسجل",
+  "errorNetwork": "خطأ في الشبكة، جارٍ إعادة المحاولة...",
+  "errorSaving": "خطأ في الحفظ",
+  "errorLoadingGroups": "خطأ في تحميل المجموعات",
+  "errorLoadingStudents": "خطأ في تحميل الطلاب",
+  "errorNoGroupData": "خطأ: بيانات المجموعة غير متوفرة.",
+
+  "verifyEmailTitle": "التحقق من البريد الإلكتروني",
+  "verifyEmailSent": "تم إرسال رسالة تحقق إلى بريدك.",
+  "verifyEmailInstructions": "الرجاء فتح بريدك الإلكتروني والضغط على الرابط لإكمال التسجيل.",
+  "verifyEmailListening": "جارٍ الاستماع للتحقق...",
+  "verifyEmailButtonResend": "إعادة إرسال الإيميل",
+  "verifyEmailButtonVerified": "لقد قمت بالتحقق، اضغط هنا",
+  "verifyEmailResentSuccess": "تم إرسال إيميل تحقق جديد",
+  "verifyEmailNotVerified": "لم يتم التحقق بعد. الرجاء فتح الإيميل أولاً.",
+  "verifyEmailLogout": "تسجيل الخروج",
+
+  "changeEmailTitle": "تغيير البريد الإلكتروني",
+  "changeEmailNewLabel": "البريد الإلكتروني الجديد",
+  "changeEmailCurrentPassword": "كلمة المرور الحالية (للتأكيد)",
+  "changeEmailSuccess": "تم تغيير الإيميل. الرجاء التحقق من بريدك الجديد.",
+  "changeEmailErrorPassword": "أدخل كلمة المرور الحالية",
+
+  "changePasswordTitle": "تغيير كلمة المرور",
+  "changePasswordCurrentLabel": "كلمة المرور الحالية",
+  "changePasswordNewLabel": "كلمة المرور الجديدة",
+  "changePasswordConfirmLabel": "تأكيد كلمة المرور الجديدة",
+  "changePasswordSuccess": "تم تغيير كلمة المرور بنجاح!",
+  "changePasswordErrorShort": "يجب أن تكون 6 أحرف على الأقل",
+  "changePasswordErrorConfirm": "أدخل كلمة المرور مرة أخرى",
+
+  "saveButton": "حفظ",
+  "addButton": "إضافة",
+  "editSaveButton": "حفظ التعديلات",
+  "confirmSaveButton": "تأكيد وحفظ",
+  "closeButton": "إغلاق",
+
+  "studentFormTitleAdd": "إضافة طالب جديد",
+  "studentFormTitleEdit": "تعديل بيانات الطالب",
+  "studentFormNameHint": "اسم الطالب بالكامل",
+  "studentFormNameValidator": "الرجاء إدخال الاسم",
+  "studentFormPhoneHint": "رقم هاتف الطالب (اختياري)",
+  "studentFormParentPhoneHint": "رقم هاتف ولي الأمر",
+  "studentFormParentPhoneValidator": "الرجاء إدخال رقم ولي الأمر",
+  "studentFormStageHint": "اختر المرحلة",
+  "studentFormStageValidator": "اختر المرحلة",
+  "studentFormGradeHint": "اختر الصف",
+  "studentFormGradeValidator": "اختر الصف",
+  "studentFormGroupLabel": "المجموعة: {groupName}",
+  "@studentFormGroupLabel": {
+    "placeholders": {
+      "groupName": {
+        "type": "String"
+      }
+    }
+  },
+
+  "gradeFormTitleAdd": "إضافة درجة لاختبار",
+  "gradeFormTitleEdit": "تعديل الدرجة",
+  "gradeFormTestNameHint": "اسم الاختبار (اختياري)",
+  "gradeFormStudentGradeHint": "درجة الطالب",
+  "gradeFormStudentGradeValidator": "أدخل الدرجة",
+  "gradeFormTotalGradeHint": "الدرجة الكلية",
+  "gradeFormTotalGradeValidator": "أدخل الإجمالي",
+  "gradeFormEsteemLabel": "التقدير: {esteem}",
+  "@gradeFormEsteemLabel": {
+    "placeholders": {
+      "esteem": {
+        "type": "String"
+      }
+    }
+  },
+  "gradeFormEsteemError": "خطأ!",
+  "gradeFormEsteemExcellent": "ممتاز",
+  "gradeFormEsteemVeryGood": "جيد جداً",
+  "gradeFormEsteemGood": "جيد",
+  "gradeFormEsteemPass": "مقبول",
+  "gradeFormEsteemWeak": "ضعيف",
+  "gradeFormErrorInvalid": "الرجاء إدخال درجات صحيحة",
+  "gradeFormSuccess": "تم حفظ الدرجة بنجاح!",
+  "errorSelectGroupStudent": "الرجاء اختيار المجموعة والطالب",
+  "gradeFormSelectGroupHint": "1. اختر المجموعة",
+  "gradeFormSelectGroupValidator": "اختر مجموعة",
+  "gradeFormSelectStudentHint": "2. اختر الطالب",
+  "gradeFormSelectStudentValidator": "اختر طالب",
+
+  "scheduleTitle": "الجدول",
+  "scheduleTabToday": "حصص اليوم",
+  "scheduleTabWeek": "جدول الأسبوع",
+  "scheduleNoClasses": "لا توجد حصص مجدولة لهذا اليوم.",
+  "scheduleFormTitleAdd": "إضافة حصة جديدة",
+  "scheduleFormTitleEdit": "تعديل الحصة",
+  "scheduleFormClassTitle": "عنوان الحصة",
+  "scheduleFormClassTitleHint": "عنوان الحصة (أو اسم المجموعة)",
+  "scheduleFormClassTitleValidator": "الرجاء إدخال عنوان",
+  "scheduleFormGroup": "المجموعة",
+  "scheduleFormTime": "التوقيت",
+  "scheduleFormDate": "التاريخ",
+  "scheduleFormStartTime": "وقت البداية",
+  "scheduleFormEndTime": "وقت النهاية",
+  "scheduleFormDuration": "المدة: {duration}",
+  "@scheduleFormDuration": {
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "scheduleFormErrorTime": "خطأ: وقت النهاية يجب أن يكون بعد وقت البداية",
+  "scheduleFormErrorConflict": "خطأ: يوجد تضارب في المواعيد مع حصة أخرى.",
+  "scheduleFormErrorFillFields": "الرجاء ملء جميع حقول الوقت والتاريخ",
+  "scheduleFormDayOfWeek": "اختر اليوم",
+
+  "paymentFormTitleAdd": "إضافة دفعة مالية",
+  "paymentFormTitleEdit": "تعديل الدفعة",
+  "paymentFormAmountHint": "3. المبلغ المدفوع (بالجنيه)",
+  "paymentFormAmountValidator": "أدخل المبلغ",
+  "paymentFormDateLabel": "4. تاريخ الدفع",
+  "paymentFormErrorAmount": "الرجاء إدخال مبلغ صحيح",
+  "paymentFormSuccess": "تم حفظ الدفعة بنجاح!",
+
+  "attendanceTitle": "تسجيل الحضور",
+  "attendanceSelectGroup": "اختر المجموعة لعرض الطلاب",
+  "attendanceNoStudents": "لا يوجد طلاب في هذه المجموعة.",
+  "attendancePresent": "حاضر",
+  "attendanceAbsent": "غايب",
+  "attendanceLate": "متأخر",
+  "attendanceExcused": "إذن",
+  "attendanceSaveTooltip": "حفظ",
+  "attendanceSaveSuccess": "تم حفظ الحضور بنجاح!",
+
+  "financialLogTitle": "السجل المالي التفصيلي",
+  "financialLogTotal": "الإجمالي: {total} ج",
+  "@financialLogTotal": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "financialLogLast50": "آخر 50 عملية",
+  "financialLogNoPayments": "لا توجد دفعات في هذه الفترة.",
+  "financialLogChangePeriod": "تغيير الفترة",
+
+  "financialsMonthlyTotal": "إجمالي الدخل (شهر {month})",
+  "@financialsMonthlyTotal": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "financialsTotalCurrency": "{total} جنيه",
+  "@financialsTotalCurrency": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "financialsDetailedLog": "سجل تفصيلي",
+
+  "teacherProfileTitle": "الملف الشخصي",
+  "teacherProfileEditTitle": "تعديل الملف الشخصي",
+  "teacherProfileEditTooltip": "تعديل ملفي الشخصي",
+  "teacherProfileErrorNotFound": "خطأ: لم يتم العثور على بيانات المستخدم.",
+  "teacherProfilePhone": "رقم الهاتف",
+  "teacherProfileBio": "المدرسة / نبذة",
+  "teacherProfileBioHint": "المدرسة / نبذة (مثل: مدرس رياضيات ثانوي)",
+  "teacherProfileSaveSuccess": "تم حفظ التعديلات",
+  "teacherProfileInfoNotSet": "لم يتم الإدخال",
+
+  "aboutTitle": "عن التطبيق",
+  "aboutAppVersion": "إصدار التطبيق",
+  "aboutCheckForUpdates": "البحث عن تحديثات",
+  "aboutChecking": "جارٍ البحث...",
+  "aboutNoUpdate": "أنت على أحدث إصدار.",
+  "updateTitle": "تحديث جديد متوفر!",
+  "updateContent": "يوجد إصدار أحدث من التطبيق. هل تريد تحميله الآن؟",
+  "updateButton": "تحديث الآن",
+  "downloadStatusDownloading": "جارٍ التحميل... {progress}%",
+  "@downloadStatusDownloading": {
+    "placeholders": {
+      "progress": {
+        "type": "String"
+      }
+    }
+  },
+  "downloadStatusComplete": "اكتمل التحميل. جارٍ فتح المثبت...",
+  "downloadError": "فشل تحميل التحديث",
+
+  "aboutAppContent": "تطبيق EduAssist هو مساعدك الذكي لإدارة شؤون الطلاب، المجموعات، الحضور، الدرجات، والماليات بكفاءة عالية. تم التطوير بواسطة EduAssist.",
+  "contactPhone": "01027645327",
+
+  "daySat": "السبت",
+  "daySun": "الأحد",
+  "dayMon": "الاثنين",
+  "dayTue": "الثلاثاء",
+  "dayWed": "الأربعاء",
+  "dayThu": "الخميس",
+  "dayFri": "الجمعة"
+}

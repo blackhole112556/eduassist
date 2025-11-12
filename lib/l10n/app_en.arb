@@ -1,0 +1,340 @@
+{
+  "@@locale": "en",
+
+  "appName": "EduAssist",
+
+  "loginTitle": "Login",
+  "emailHint": "Email Address",
+  "passwordHint": "Password",
+  "loginButton": "Login",
+  "createAccountLink": "Don't have an account? Sign Up",
+
+  "signupTitle": "Create a New Account",
+  "nameHint": "Full Name",
+  "confirmPasswordHint": "Confirm Password",
+  "signupButton": "Sign Up",
+  "haveAccountLink": "Already have an account? Login",
+
+  "settingsTitle": "Settings",
+  "language": "Language",
+  "theme": "Appearance",
+  "themeLight": "Light Mode",
+  "themeDark": "Dark Mode",
+  "themeSystem": "System Default",
+  "themeConfirmTitle": "Confirm Theme Change",
+  "themeConfirmContent": "Applying this change requires an app restart. Do you want to proceed?",
+  "themeConfirmLater": "Later",
+  "themeConfirmNow": "Restart Now",
+  "themeSaved": "Saved. Changes will apply on next restart.",
+  "colorTitle": "Primary Color",
+  "colorChoose": "Choose app color",
+  "securityTitle": "Security",
+  "securityChangeEmail": "Change Email",
+  "securityChangePassword": "Change Password",
+  "privacyTitle": "Privacy",
+  "privacyDurationTitle": "Number Display Duration",
+  "privacyDurationSubtitle": "Auto-hide after {seconds} seconds",
+  "@privacyDurationSubtitle": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "duration3Seconds": "3 Seconds (Fast)",
+  "duration5Seconds": "5 Seconds (Medium)",
+  "duration10Seconds": "10 Seconds (Slow)",
+
+  "tabHome": "Home",
+  "tabGroups": "Groups",
+  "tabAllStudents": "All Students",
+  "tabFinancials": "Financials",
+  "homeUpcomingClass": "Upcoming Class",
+  "homeNoUpcomingClass": "No upcoming classes",
+  "homeClassNow": "In Progress...",
+  "homeOverview": "Overview",
+  "homeQuickActions": "Quick Actions",
+  "homeGroupsTotal": "Total Groups",
+  "homeStudentsTotal": "Total Students",
+  "homeActionAttendance": "Take Attendance",
+  "homeActionGrades": "Add Grades",
+  "homeActionSchedule": "Schedule",
+  "homeActionPayment": "Add Payment",
+  "groupsSearchHint": "Search by name...",
+  "groupsNoGroups": "No groups found. Add one now!",
+  "groupsAddTitle": "Add New Group",
+  "groupsEditTitle": "Edit Group",
+  "groupsNameLabel": "Group Name",
+  "groupsNameValidator": "Please enter a group name",
+  "groupsStudentCount": "Students: {count}",
+  "@groupsStudentCount": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "studentsNoResults": "No matching results found",
+
+  "drawerMyProfile": "My Profile",
+  "drawerSettings": "Settings",
+  "drawerAllStudents": "All Students",
+  "drawerContactUs": "Contact Us",
+  "drawerRateApp": "Rate App",
+  "drawerLogout": "Logout",
+
+  "studentProfileTitle": "Student Profile",
+  "studentProfileEdit": "Edit Student Data",
+  "profileTabInfo": "Info",
+  "profileTabGrades": "Grades",
+  "profileTabPayments": "Payments",
+  "profileTabAttendance": "Attendance",
+  "infoLevel": "Level",
+  "infoGroup": "Group",
+  "infoStudentPhone": "Student Phone",
+  "infoParentPhone": "Parent Phone",
+  "infoNoValue": "Not Set",
+  "contactCall": "Call",
+  "contactWhatsApp": "WhatsApp",
+
+  "gradesNoGrades": "No grades recorded.",
+  "paymentsNoPayments": "No payments recorded.",
+  "attendanceNoRecords": "No attendance records for this group.",
+  "attendanceAllPresent": "Student is present for all recorded sessions.",
+  "attendanceStatusAbsent": "Absent",
+  "attendanceStatusLate": "Late",
+  "attendanceStatusExcused": "Excused",
+  "attendanceStatusOther": "Not Recorded",
+
+  "deleteConfirmTitle": "Confirm Deletion",
+  "deleteConfirmContent": "Are you sure you want to delete {item}?",
+  "@deleteConfirmContent": {
+    "placeholders": {
+      "item": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteButtonDelete": "Delete",
+  "cancelButton": "Cancel",
+  "editButton": "Edit",
+  "test": "Test",
+  "paymentAmount": "{amount} EGP",
+  "@paymentAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+
+  "errorCannotCall": "Could not place call",
+  "errorCannotOpenWhatsApp": "Could not open WhatsApp. Make sure it is installed.",
+  "errorWrongPassword": "The current password is incorrect.",
+  "errorEmailInUse": "This email is already in use.",
+  "errorInvalidEmail": "The email format is invalid.",
+  "errorWeakPassword": "The new password is too weak.",
+  "errorPasswordMismatch": "The new passwords do not match.",
+  "errorGeneric": "An unexpected error occurred.",
+  "errorUserNotFound": "User is not signed in",
+  "errorNetwork": "Network error, retrying...",
+  "errorSaving": "Error saving data",
+  "errorLoadingGroups": "Error loading groups",
+  "errorLoadingStudents": "Error loading students",
+  "errorNoGroupData": "Error: Group data is missing.",
+
+  "verifyEmailTitle": "Verify Your Email",
+  "verifyEmailSent": "A verification email has been sent.",
+  "verifyEmailInstructions": "Please check your email and click the link to complete registration.",
+  "verifyEmailListening": "Listening for verification...",
+  "verifyEmailButtonResend": "Resend Email",
+  "verifyEmailButtonVerified": "I have verified, check now",
+  "verifyEmailResentSuccess": "New verification email sent",
+  "verifyEmailNotVerified": "Not yet verified. Please check your email first.",
+  "verifyEmailLogout": "Logout",
+
+  "changeEmailTitle": "Change Email",
+  "changeEmailNewLabel": "New Email Address",
+  "changeEmailCurrentPassword": "Current Password (for confirmation)",
+  "changeEmailSuccess": "Email changed. Please verify your new email.",
+  "changeEmailErrorPassword": "Enter your current password",
+
+  "changePasswordTitle": "Change Password",
+  "changePasswordCurrentLabel": "Current Password",
+  "changePasswordNewLabel": "New Password",
+  "changePasswordConfirmLabel": "Confirm New Password",
+  "changePasswordSuccess": "Password changed successfully!",
+  "changePasswordErrorShort": "Must be at least 6 characters",
+  "changePasswordErrorConfirm": "Enter password again",
+
+  "saveButton": "Save",
+  "addButton": "Add",
+  "editSaveButton": "Save Changes",
+  "confirmSaveButton": "Confirm & Save",
+  "closeButton": "Close",
+
+  "studentFormTitleAdd": "Add New Student",
+  "studentFormTitleEdit": "Edit Student Data",
+  "studentFormNameHint": "Student's Full Name",
+  "studentFormNameValidator": "Please enter a name",
+  "studentFormPhoneHint": "Student Phone (Optional)",
+  "studentFormParentPhoneHint": "Parent's Phone",
+  "studentFormParentPhoneValidator": "Please enter parent's phone",
+  "studentFormStageHint": "Select Stage",
+  "studentFormStageValidator": "Select a stage",
+  "studentFormGradeHint": "Select Grade",
+  "studentFormGradeValidator": "Select a grade",
+  "studentFormGroupLabel": "Group: {groupName}",
+  "@studentFormGroupLabel": {
+    "placeholders": {
+      "groupName": {
+        "type": "String"
+      }
+    }
+  },
+
+  "gradeFormTitleAdd": "Add Test Grade",
+  "gradeFormTitleEdit": "Edit Grade",
+  "gradeFormTestNameHint": "Test Name (Optional)",
+  "gradeFormStudentGradeHint": "Student's Grade",
+  "gradeFormStudentGradeValidator": "Enter grade",
+  "gradeFormTotalGradeHint": "Total Grade",
+  "gradeFormTotalGradeValidator": "Enter total",
+  "gradeFormEsteemLabel": "Esteem: {esteem}",
+  "@gradeFormEsteemLabel": {
+    "placeholders": {
+      "esteem": {
+        "type": "String"
+      }
+    }
+  },
+  "gradeFormEsteemError": "Error!",
+  "gradeFormEsteemExcellent": "Excellent",
+  "gradeFormEsteemVeryGood": "Very Good",
+  "gradeFormEsteemGood": "Good",
+  "gradeFormEsteemPass": "Pass",
+  "gradeFormEsteemWeak": "Weak",
+  "gradeFormErrorInvalid": "Please enter valid grades",
+  "gradeFormSuccess": "Grade saved successfully!",
+  "errorSelectGroupStudent": "Please select group and student",
+  "gradeFormSelectGroupHint": "1. Select Group",
+  "gradeFormSelectGroupValidator": "Select a group",
+  "gradeFormSelectStudentHint": "2. Select Student",
+  "gradeFormSelectStudentValidator": "Select a student",
+
+  "scheduleTitle": "Schedule",
+  "scheduleTabToday": "Today's Classes",
+  "scheduleTabWeek": "Weekly Schedule",
+  "scheduleNoClasses": "No classes scheduled for this day.",
+  "scheduleFormTitleAdd": "Add New Class",
+  "scheduleFormTitleEdit": "Edit Class",
+  "scheduleFormClassTitle": "Class Title",
+  "scheduleFormClassTitleHint": "Class Title (or Group Name)",
+  "scheduleFormClassTitleValidator": "Please enter a title",
+  "scheduleFormGroup": "Group",
+  "scheduleFormTime": "Time",
+  "scheduleFormDate": "Date",
+  "scheduleFormStartTime": "Start Time",
+  "scheduleFormEndTime": "End Time",
+  "scheduleFormDuration": "Duration: {duration}",
+  "@scheduleFormDuration": {
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "scheduleFormErrorTime": "Error: End time must be after start time",
+  "scheduleFormErrorConflict": "Error: This time conflicts with an existing class.",
+  "scheduleFormErrorFillFields": "Please fill all date and time fields",
+  "scheduleFormDayOfWeek": "Select Day",
+
+  "paymentFormTitleAdd": "Add New Payment",
+  "paymentFormTitleEdit": "Edit Payment",
+  "paymentFormAmountHint": "3. Amount Paid (EGP)",
+  "paymentFormAmountValidator": "Enter amount",
+  "paymentFormDateLabel": "4. Payment Date",
+  "paymentFormErrorAmount": "Please enter a valid amount",
+  "paymentFormSuccess": "Payment saved successfully!",
+
+  "attendanceTitle": "Take Attendance",
+  "attendanceSelectGroup": "Select group to show students",
+  "attendanceNoStudents": "No students in this group.",
+  "attendancePresent": "Present",
+  "attendanceAbsent": "Absent",
+  "attendanceLate": "Late",
+  "attendanceExcused": "Excused",
+  "attendanceSaveTooltip": "Save",
+  "attendanceSaveSuccess": "Attendance saved successfully!",
+
+  "financialLogTitle": "Detailed Financial Log",
+  "financialLogTotal": "Total: {total} EGP",
+  "@financialLogTotal": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "financialLogLast50": "Last 50 transactions",
+  "financialLogNoPayments": "No payments in this period.",
+  "financialLogChangePeriod": "Change Period",
+
+  "financialsMonthlyTotal": "Total Income ({month})",
+  "@financialsMonthlyTotal": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "financialsTotalCurrency": "{total} EGP",
+  "@financialsTotalCurrency": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "financialsDetailedLog": "Detailed Log",
+
+  "teacherProfileTitle": "Profile",
+  "teacherProfileEditTitle": "Edit Profile",
+  "teacherProfileEditTooltip": "Edit my profile",
+  "teacherProfileErrorNotFound": "Error: User data not found.",
+  "teacherProfilePhone": "Phone Number",
+  "teacherProfileBio": "School / Bio",
+  "teacherProfileBioHint": "School / Bio (e.g., Math Teacher)",
+  "teacherProfileSaveSuccess": "Changes saved",
+  "teacherProfileInfoNotSet": "Not set",
+
+  "aboutTitle": "About",
+  "aboutAppVersion": "App Version",
+  "aboutCheckForUpdates": "Check for Updates",
+  "aboutChecking": "Checking...",
+  "aboutNoUpdate": "You are on the latest version.",
+  "updateTitle": "New Update Available!",
+  "updateContent": "A new version of the app is available. Would you like to download it now?",
+  "updateButton": "Update Now",
+  "downloadStatusDownloading": "Downloading... {progress}%",
+  "@downloadStatusDownloading": {
+    "placeholders": {
+      "progress": {
+        "type": "String"
+      }
+    }
+  },
+  "downloadStatusComplete": "Download complete. Opening installer...",
+  "downloadError": "Failed to download update",
+
+  "aboutAppContent": "EduAssist is your smart assistant for managing students, groups, attendance, grades, and finances efficiently. Developed by EduAssist.",
+  "contactPhone": "01027645327",
+
+  "daySat": "Saturday",
+  "daySun": "Sunday",
+  "dayMon": "Monday",
+  "dayTue": "Tuesday",
+  "dayWed": "Wednesday",
+  "dayThu": "Thursday",
+  "dayFri": "Friday"
+}
